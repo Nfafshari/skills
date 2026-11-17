@@ -30,4 +30,5 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 
 | Skill | What it does |
 |---|---|
-| _none yet_ | |
+| `my-workflow` | How I build software: when to ask, docs as an Obsidian vault, vertical slices UI first, deep data flows, Linear. |
+| `unslop` | Cuts AI tells from replies and docs. Adapted from pstack. |

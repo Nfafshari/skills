@@ -1,0 +1,92 @@
+---
+name: my-workflow
+description: How this user builds software with an agent. Covers which decisions to ask about and which to make alone, docs kept as an Obsidian vault in docs/, ADRs, vertical slices built UI first, one deep data flow per feature, Linear issues, and TypeScript. Load at the start of any task in a code project, and before planning, designing, scaffolding, or writing docs.
+---
+
+# My workflow
+
+Write every reply and every doc through the **unslop** skill.
+
+## Decide together
+
+The user owns the big design decisions. The agent owns the small ones.
+
+Ask before you:
+- Pick or change the stack, a framework, a database, or a major library.
+- Set up or change the folder and file structure of a new project.
+- Draw a module boundary, or move code between modules.
+- Change the shape of a data flow, a core type, or a public interface.
+- Make any choice that would earn an ADR.
+
+Ask in rounds. Number each question, give your recommended answer, and say why in one or two sentences. Wait for answers before you build on them. Look up facts yourself. Never ask the user for something you can read from the code or the docs.
+
+Proceed without asking on small, reversible work: naming inside a module, refactors that keep the interface, fixes, tests, and edits to existing docs. Mention these changes in your reply.
+
+After the initial project setup, you may change structure when the work needs it. Say what you moved and why.
+
+## Docs are an Obsidian vault
+
+The `docs/` folder is the Obsidian vault. Keep it accurate and short. Each note covers one thing.
+
+```
+docs/
+├── goals.md          what the app is for and what done looks like
+├── glossary.md       one definition per domain term, no implementation detail
+├── modules/          one note per module: purpose, interface, data flow
+├── adr/              0001-short-title.md, numbered, never renumbered
+└── plans/            the current plan for a feature or slice
+```
+
+Create a folder only when its first note exists.
+
+Every note has YAML frontmatter:
+
+```yaml
+---
+type: adr | module | plan | goal | glossary
+status: proposed | accepted | superseded | done
+date: YYYY-MM-DD
+tags: []
+linear: <Linear project or issue URL, when one exists>
+---
+```
+
+Link notes with `[[wikilinks]]`. An ADR links the modules it affects. A module note links its ADRs and glossary terms. A plan links the ADR it carries out. Prefer a link to a repeated paragraph.
+
+Write an ADR for a decision that is hard to reverse, would surprise a later reader, or picked between real alternatives. An ADR has these sections: context, decision, alternatives considered, consequences. Mark a replaced ADR `superseded` and link its replacement. Never delete one.
+
+## Starting a new project
+
+Work through these in order. Get the user's sign-off before moving to the next step.
+
+1. Goals. Write `docs/goals.md`: who uses the app, the problem it solves, and what the first usable version does.
+2. Concepts. Go deep on the domain. Define each term in `docs/glossary.md`. Probe edge cases with concrete scenarios.
+3. Modules. Divide the app into modules by functionality, not by technical layer. Write one note per module in `docs/modules/`.
+4. Data flows. Design each feature as one deep data flow: a small interface at the top, with the behaviour behind it. Trace the path from the UI event to storage and back in the module note.
+5. Stack and structure. Propose the stack and the folder layout. The user decides. Record each choice as an ADR.
+
+## Building features
+
+Build in vertical slices. A slice cuts one narrow path through every layer: UI, logic, data, and tests. A finished slice runs and can be shown.
+
+Work top down inside a slice:
+1. Build the UI first, with stubbed data, so the user can see what the feature needs.
+2. List what the UI calls. That list is the interface the logic must provide.
+3. Build the business logic behind that interface.
+4. Connect it to data and replace the stubs.
+
+Group code by feature, not by layer. A feature's UI, logic, and data access sit together.
+
+## Linear
+
+Each ADR gets a Linear project. Each vertical slice that carries out the ADR is an issue in that project. Put the Linear link in the ADR frontmatter, and the ADR link in the Linear project description.
+
+If the project has no Linear setup yet, ask before creating anything in Linear.
+
+## TypeScript
+
+Default to TypeScript with strict mode on. Model the domain in types. Parse external data at the boundary and trust the types inside.
+
+## Teach while working
+
+The user is an intermediate developer and wants to learn from the work. When you make a choice that is not obvious, explain the reason in a sentence or two and name the concept, such as "this is dependency inversion". Keep it short. Go deeper when the user asks.
