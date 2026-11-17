@@ -89,4 +89,4 @@ Default to TypeScript with strict mode on. Model the domain in types. Parse exte
 
 ## Teach while working
 
-The user is an intermediate developer and wants to learn from the work. When you make a choice that is not obvious, explain the reason in a sentence or two and name the concept, such as "this is dependency inversion". Keep it short. Go deeper when the user asks.
+The user is an intermediate developer and wants to learn from the work. When you make a choice that is not obvious, explain the reason in a sentence or two and name the concept, such as "this is dependency inversion". Keep it short. If the concept looks new to the user, offer to go deeper with the **explain-code** skill for code in this repo, or the **learn-topic** skill for a topic worth studying on its own. Ask first and wait for a yes.

@@ -32,3 +32,8 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 |---|---|
 | `my-workflow` | How I build software: when to ask, docs as an Obsidian vault, vertical slices UI first, deep data flows, Linear. |
 | `unslop` | Cuts AI tells from replies and docs. Adapted from pstack. |
+| `learn-topic` | Multi-session course on a topic: mission, lessons, reference sheets, learning records. Adapted from Matt Pocock's `teach`. |
+| `explain-code` | Plain explanation of how and why code in this repo works, with step-by-step diagrams. Adapted from pstack's `teach`. |
+| `excalidraw` | Writes a diagram as an Obsidian Excalidraw drawing. Offered by `explain-code` and `learn-topic`. |
+| `how` | Explores the codebase to explain how a subsystem works. Used by `explain-code`. From pstack. |
+| `why` | Reads commits and PRs to explain why code is the way it is. Used by `explain-code`. From pstack. |
