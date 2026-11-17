@@ -1,0 +1,11 @@
+{
+  "name": "nfafshari-skills",
+  "owner": { "name": "Nfafshari" },
+  "plugins": [
+    {
+      "name": "my-skills",
+      "source": "./",
+      "description": "Personal collection of Claude Code skills."
+    }
+  ]
+}
