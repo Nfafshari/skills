@@ -31,6 +31,7 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | Skill | What it does |
 |---|---|
 | `my-workflow` | How I build software: when to ask, docs as an Obsidian vault, vertical slices UI first, deep data flows, Linear. |
+| `setup-project` | Connects a repo to a Linear team and records it in the repo's `CLAUDE.md`. User-invoked. |
 | `unslop` | Cuts AI tells from replies and docs. Adapted from pstack. |
 | `learn-topic` | Multi-session course on a topic: mission, lessons, reference sheets, learning records. Adapted from Matt Pocock's `teach`. |
 | `explain-code` | Plain explanation of how and why code in this repo works, with step-by-step diagrams. Adapted from pstack's `teach`. |

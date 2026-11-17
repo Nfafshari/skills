@@ -79,9 +79,9 @@ Group code by feature, not by layer. A feature's UI, logic, and data access sit 
 
 ## Linear
 
-Each ADR gets a Linear project. Each vertical slice that carries out the ADR is an issue in that project. Put the Linear link in the ADR frontmatter, and the ADR link in the Linear project description.
+Each ADR gets a Linear project. Each vertical slice that carries out the ADR is an issue in that project. Order between slices uses Linear's "blocked by" relation. Put the Linear project URL in the ADR frontmatter, and the ADR file path in the Linear project description.
 
-If the project has no Linear setup yet, ask before creating anything in Linear.
+The `## Linear` section of the repo's `CLAUDE.md` names the team. If the section is missing, suggest running `/setup-project`. Ask before creating anything in Linear.
 
 ## TypeScript
 
