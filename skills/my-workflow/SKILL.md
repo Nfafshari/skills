@@ -18,7 +18,7 @@ Ask before you:
 - Change the shape of a data flow, a core type, or a public interface.
 - Make any choice that would earn an ADR.
 
-Ask in rounds. Number each question, give your recommended answer, and say why in one or two sentences. Wait for answers before you build on them. Look up facts yourself. Never ask the user for something you can read from the code or the docs.
+Ask in rounds, in the format of the **my-skills:grilling** skill. Number each question, give your recommended answer, and say why in one or two sentences. Wait for answers before you build on them. Look up facts yourself. Never ask the user for something you can read from the code or the docs.
 
 Proceed without asking on small, reversible work: naming inside a module, refactors that keep the interface, fixes, tests, and edits to existing docs. Mention these changes in your reply.
 
@@ -53,7 +53,7 @@ linear: <Linear project or issue URL, when one exists>
 
 Link notes with `[[wikilinks]]`. An ADR links the modules it affects. A module note links its ADRs and glossary terms. A plan links the ADR it carries out. Prefer a link to a repeated paragraph.
 
-Write an ADR for a decision that is hard to reverse, would surprise a later reader, or picked between real alternatives. An ADR has these sections: context, decision, alternatives considered, consequences. Mark a replaced ADR `superseded` and link its replacement. Never delete one.
+Write an ADR only for a decision that meets all three tests: it is hard to reverse, it would surprise a later reader, and it picked between real alternatives. An ADR can be one paragraph with the context, the decision, and the reason. Add sections such as considered options or consequences only when they say something new. Mark a replaced ADR `superseded` and link its replacement. Never delete one. The **my-skills:domain-modeling** skill has the ADR and glossary formats.
 
 ## Starting a new project
 
