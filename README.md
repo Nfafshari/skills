@@ -39,6 +39,8 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | `prototype` | Throwaway prototype to answer a logic or UI question. From Matt Pocock. |
 | `to-plan` | Turns the conversation into a plan note in `docs/plans/`. User-invoked. Adapted from Matt Pocock's `to-spec`. |
 | `to-tickets` | Breaks a plan into vertical slices and creates Linear issues with "blocked by" relations. User-invoked. Adapted from Matt Pocock. |
+| `wayfinder` | Plans work too big for one session as a map of decision tickets in Linear, then resolves them one at a time. User-invoked. Adapted from Matt Pocock. |
+| `research` | Background agent reads primary sources and writes a note in `docs/research/`. Adapted from Matt Pocock. |
 | `architect` | Sketches two shapes for a change before code, recommends one, and lets you pick. User-invoked. Adapted from pstack. |
 | `in-your-own-words` | Restates your goals and the problem in its own words. User-invoked. From pstack. |
 | `typescript-best-practices` | TypeScript rules and examples: discriminated unions, branded types, no `as` casts, boundary parsing. From pstack. |
@@ -49,3 +51,7 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | `excalidraw` | Writes a diagram as an Obsidian Excalidraw drawing. Offered by `explain-code` and `learn-topic`. |
 | `how` | Explores the codebase to explain how a subsystem works. Used by `explain-code`. From pstack. |
 | `why` | Reads commits and PRs to explain why code is the way it is. Used by `explain-code`. From pstack. |
+
+## Hook
+
+`hooks/session-start.sh` runs at session start, resume, `/clear`, and after compaction. It adds the text of `unslop` and `my-workflow` to the context, about 2,000 tokens, so both apply in every session without being invoked.

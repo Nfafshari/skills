@@ -34,7 +34,8 @@ docs/
 ├── glossary.md       one definition per domain term, no implementation detail
 ├── modules/          one note per module: purpose, interface, data flow
 ├── adr/              0001-short-title.md, numbered, never renumbered
-└── plans/            the current plan for a feature or slice
+├── plans/            the current plan for a feature or slice
+└── research/         findings from the research skill, with sources
 ```
 
 Create a folder only when its first note exists.
@@ -43,7 +44,7 @@ Every note has YAML frontmatter:
 
 ```yaml
 ---
-type: adr | module | plan | goal | glossary
+type: adr | module | plan | goal | glossary | research
 status: proposed | accepted | superseded | done
 date: YYYY-MM-DD
 tags: []
@@ -57,13 +58,17 @@ Write an ADR only for a decision that meets all three tests: it is hard to rever
 
 ## Starting a new project
 
-Work through these in order. Get the user's sign-off before moving to the next step.
+Work through these in order. Get the user's sign-off before moving to the next step. Write no code until step 5 is done.
 
-1. Goals. Write `docs/goals.md`: who uses the app, the problem it solves, and what the first usable version does.
-2. Concepts. Go deep on the domain. Define each term in `docs/glossary.md`. Probe edge cases with concrete scenarios.
-3. Modules. Divide the app into modules by functionality, not by technical layer. Write one note per module in `docs/modules/`.
-4. Data flows. Design each feature as one deep data flow: a small interface at the top, with the behaviour behind it. Trace the path from the UI event to storage and back in the module note.
-5. Stack and structure. Propose the stack and the folder layout. The user decides. Record each choice as an ADR.
+1. Goals. Use the **my-skills:grilling** skill. Write `docs/goals.md`: who uses the app, the problem it solves, and what the first usable version does.
+2. Concepts. Use the **my-skills:domain-modeling** skill. Go deep on the domain. Define each term in `docs/glossary.md`. Probe edge cases with concrete scenarios.
+3. Modules. Use the **my-skills:codebase-design** skill. Divide the app into modules by functionality, not by technical layer. Write one note per module in `docs/modules/`.
+4. Data flows. Design each feature as one deep data flow: a small interface at the top, with the behaviour behind it. Trace the path from the UI event to storage and back in the module note. Offer an Excalidraw drawing of each flow with the **my-skills:excalidraw** skill.
+5. Stack and structure. Use the **my-skills:architect** skill. Propose the stack and the folder layout. The user decides. Record each choice that passes the ADR tests as an ADR.
+
+When the steps are done, offer `/setup-project` to connect Linear.
+
+If the project is too big to settle in one session, or the way to a first version is unclear, suggest `/wayfinder` instead. Its destination is these five steps, done.
 
 ## Building features
 
