@@ -39,6 +39,10 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | `prototype` | Throwaway prototype to answer a logic or UI question. From Matt Pocock. |
 | `to-plan` | Turns the conversation into a plan note in `docs/plans/`. User-invoked. Adapted from Matt Pocock's `to-spec`. |
 | `to-tickets` | Breaks a plan into vertical slices and creates Linear issues with "blocked by" relations. User-invoked. Adapted from Matt Pocock. |
+| `architect` | Sketches two shapes for a change before code, recommends one, and lets you pick. User-invoked. Adapted from pstack. |
+| `in-your-own-words` | Restates your goals and the problem in its own words. User-invoked. From pstack. |
+| `typescript-best-practices` | TypeScript rules and examples: discriminated unions, branded types, no `as` casts, boundary parsing. From pstack. |
+| `principle-*` | Nine short principles the agent loads when they apply: foundational thinking, model the domain, experience first, sequence verifiable units, type system discipline, boundary discipline, test behavior, subtract before you add, prove it works. From pstack. |
 | `unslop` | Cuts AI tells from replies and docs. Adapted from pstack. |
 | `learn-topic` | Multi-session course on a topic: mission, lessons, reference sheets, learning records. Adapted from Matt Pocock's `teach`. |
 | `explain-code` | Plain explanation of how and why code in this repo works, with step-by-step diagrams. Adapted from pstack's `teach`. |
