@@ -60,6 +60,13 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | `principle-*` | Thirteen short principles the agent loads when they apply: foundational thinking, model the domain, experience first, sequence verifiable units, type system discipline, boundary discipline, test behavior, subtract before you add, prove it works, encode lessons in structure, fix root causes, attack the premise, minimize reader load. From pstack. |
 | `no-comments` | Spawns the `comment-sicko` agent to strip comments from a diff, then fixes the workarounds they excused. User-invoked. From pstack. |
 | `create-verification-skill` | Generates a project skill with a feature map and an app driver, so the agent can prove each slice works. User-invoked. Adapted from pstack. |
+| `handoff` | Writes the session as a handoff file a fresh session can pick up, pointing to plans, ADRs, and Linear instead of repeating them. User-invoked. Adapted from Matt Pocock. |
+| `recall` | Rebuilds your context on a topic from past sessions, Linear, git, and `docs/`, as a short brief with the next move. User-invoked. Adapted from pstack. |
+| `ketchup` | Catches you up on everything since your last message and lists each decision waiting on you. User-invoked. Adapted from pstack. |
+| `bro` | Re-explains the last message in plain words with the project's terms. User-invoked. Adapted from pstack and Matt Pocock. |
+| `retro` | Reviews a session and proposes fixes to the repo and the skills, checks before prose. User-invoked. Adapted from Matt Pocock and pstack. |
+| `correct` | Finds mistakes agents keep repeating and makes each impossible, proving every new check on a real past mistake. User-invoked. Adapted from pstack. |
+| `writing-for-agents` | How to write skills and `CLAUDE.md`: descriptions, context cost, steps with clear done conditions, moving reference out of the main file. From Matt Pocock. |
 | `unslop` | Cuts AI tells from replies and docs. Adapted from pstack. |
 | `learn-topic` | Multi-session course on a topic: mission, lessons, reference sheets, learning records. Adapted from Matt Pocock's `teach`. |
 | `explain-code` | Plain explanation of how and why code in this repo works, with step-by-step diagrams. Adapted from pstack's `teach`. |

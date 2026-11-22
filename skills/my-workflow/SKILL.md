@@ -26,7 +26,7 @@ After the initial project setup, you may change structure when the work needs it
 
 ## Corrections become checks
 
-When the user corrects you, first propose a check that makes the mistake impossible: a lint rule, a type, a test, or an API that can't be misused. Add a line to a skill or doc only when the lesson needs judgment and no check can hold it. The **my-skills:principle-encode-lessons-in-structure** skill has the rule.
+When the user corrects you, first propose a check that makes the mistake impossible: a lint rule, a type, a test, or an API that can't be misused. Add a line to a skill or doc only when the lesson needs judgment and no check can hold it. The **my-skills:principle-encode-lessons-in-structure** skill has the rule. After a session with several corrections, suggest `/retro`. When the same mistake keeps coming back across sessions, suggest `/correct`.
 
 ## Docs are an Obsidian vault
 
