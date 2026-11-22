@@ -76,7 +76,7 @@ If the project is too big to settle in one session, or the way to a first versio
 
 ## Building features
 
-Build in vertical slices. A slice cuts one narrow path through every layer: UI, logic, data, and tests. A finished slice runs and can be shown.
+Build in vertical slices. A slice cuts one narrow path through every layer: UI, logic, data, and tests. A finished slice runs and can be shown. Run `/implement` with a Linear issue to build one slice. Debug with the **my-skills:diagnosing-bugs** skill.
 
 Work top down inside a slice:
 1. Build the UI first, with stubbed data, so the user can see what the feature needs.
@@ -95,6 +95,8 @@ When the project's first slice runs, suggest `/create-verification-skill` so the
 ## Linear
 
 Each ADR gets a Linear project. Each vertical slice that carries out the ADR is an issue in that project. Order between slices uses Linear's "blocked by" relation. Put the Linear project URL in the ADR frontmatter, and the ADR file path in the Linear project description.
+
+An issue moves to In Progress when work starts, In Review when its PR opens, and Done when the PR merges.
 
 The `## Linear` section of the repo's `CLAUDE.md` names the team. If the section is missing, suggest running `/setup-project`. Ask before creating anything in Linear.
 
