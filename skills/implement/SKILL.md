@@ -24,7 +24,7 @@ If you are on the default branch, create a branch first. Use the issue's Linear 
 
 Work top down, as the **my-skills:my-workflow** skill describes:
 
-1. Build the UI with stubbed data. Run the app and check it renders.
+1. Build the UI with stubbed data, following `docs/design.md` and the **my-skills:frontend-design** skill. Run the app and check it renders.
 2. List what the UI calls. Those calls are the seams. If the plan or ticket already names them, use those.
 3. Build the logic behind the seams with the **my-skills:tdd** skill.
 4. Connect the data and replace the stubs, also with **my-skills:tdd**.
@@ -37,7 +37,7 @@ Apply the **my-skills:principle-prove-it-works** skill. If the project has a `ve
 
 ## 5. Review
 
-Run the **my-skills:quick-validate** skill to check the change against the repo's rules and the ticket, and the built-in `/code-review` to look for bugs. Fix what they find. Then run `/no-comments`.
+Run the **my-skills:quick-validate** skill to check the change against the repo's rules and the ticket, and the built-in `/code-review` to look for bugs. If the diff touches UI files, also run the **my-skills:web-design-guidelines** skill. Fix what they find. Then run `/no-comments`.
 
 ## 6. Commit and close the loop
 

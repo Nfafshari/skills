@@ -36,10 +36,12 @@ The `docs/` folder is the Obsidian vault. Keep it accurate and short. Each note 
 docs/
 ├── goals.md          what the app is for and what done looks like
 ├── glossary.md       one definition per domain term, no implementation detail
+├── design.md         visual direction: references, palette, type, layout, principles
 ├── modules/          one note per module: purpose, interface, data flow
 ├── adr/              0001-short-title.md, numbered, never renumbered
 ├── plans/            the current plan for a feature or slice
-└── research/         findings from the research skill, with sources
+├── research/         findings from the research skill, with sources
+└── attachments/      screenshots and images the notes embed
 ```
 
 Create a folder only when its first note exists.
@@ -48,7 +50,7 @@ Every note has YAML frontmatter:
 
 ```yaml
 ---
-type: adr | module | plan | goal | glossary | research
+type: adr | module | plan | goal | glossary | research | design
 status: proposed | accepted | superseded | done
 date: YYYY-MM-DD
 tags: []
@@ -62,24 +64,25 @@ Write an ADR only for a decision that meets all three tests: it is hard to rever
 
 ## Starting a new project
 
-Work through these in order. Get the user's sign-off before moving to the next step. Write no code until step 5 is done.
+Work through these in order. Get the user's sign-off before moving to the next step. Write no code until step 6 is done, apart from throwaway prototypes.
 
 1. Goals. Use the **my-skills:grilling** skill. Write `docs/goals.md`: who uses the app, the problem it solves, and what the first usable version does.
 2. Concepts. Use the **my-skills:domain-modeling** skill. Go deep on the domain. Define each term in `docs/glossary.md`. Probe edge cases with concrete scenarios.
 3. Modules. Use the **my-skills:codebase-design** skill. Divide the app into modules by functionality, not by technical layer. Write one note per module in `docs/modules/`.
 4. Data flows. Design each feature as one deep data flow: a small interface at the top, with the behaviour behind it. Trace the path from the UI event to storage and back in the module note. List the flow's states and the events that move it between them. Offer an Excalidraw drawing of each flow with the **my-skills:excalidraw** skill.
-5. Stack and structure. Use the **my-skills:architect** skill. Propose the stack, the folder layout, and lint rules that enforce the module boundaries, so other modules can import only from a module's `index.ts`. Offer `/setup-pre-commit` so the lint rules, typecheck, and tests run on every commit. The user decides. Record each choice that passes the ADR tests as an ADR.
+5. Design direction. Use the **my-skills:frontend-design** skill. Gather real references from the web, ask what the user likes and dislikes, and write `docs/design.md`. Show two or three variations with the **my-skills:prototype** skill and let the user pick. Skip this step for a project with no UI.
+6. Stack and structure. Use the **my-skills:architect** skill. Propose the stack, the folder layout, and lint rules that enforce the module boundaries, so other modules can import only from a module's `index.ts`. Offer `/setup-pre-commit` so the lint rules, typecheck, and tests run on every commit. The user decides. Record each choice that passes the ADR tests as an ADR.
 
 When the steps are done, offer `/setup-project` to connect Linear.
 
-If the project is too big to settle in one session, or the way to a first version is unclear, suggest `/wayfinder` instead. Its destination is these five steps, done.
+If the project is too big to settle in one session, or the way to a first version is unclear, suggest `/wayfinder` instead. Its destination is these six steps, done.
 
 ## Building features
 
 Build in vertical slices. A slice cuts one narrow path through every layer: UI, logic, data, and tests. A finished slice runs and can be shown. Run `/implement` with a Linear issue to build one slice. Debug with the **my-skills:diagnosing-bugs** skill.
 
 Work top down inside a slice:
-1. Build the UI first, with stubbed data, so the user can see what the feature needs.
+1. Build the UI first, with stubbed data, so the user can see what the feature needs. Follow `docs/design.md` and the **my-skills:frontend-design** skill.
 2. List what the UI calls. That list is the interface the logic must provide.
 3. Build the business logic behind that interface.
 4. Connect it to data and replace the stubs.

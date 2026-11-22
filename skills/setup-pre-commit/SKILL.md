@@ -48,7 +48,7 @@ npm run typecheck
 npm run test
 ```
 
-Replace `npm` with the package manager from step 1. If `package.json` has no `lint`, `typecheck`, or `test` script, leave that line out and tell the user. A missing `lint` script means the module boundary rules from step 5 of a new project aren't running anywhere, so offer to add one.
+Replace `npm` with the package manager from step 1. If `package.json` has no `lint`, `typecheck`, or `test` script, leave that line out and tell the user. A missing `lint` script means the module boundary rules from step 6 of a new project aren't running anywhere, so offer to add one.
 
 lint-staged runs first because it only touches staged files. The full lint, typecheck, and tests run after it.
 

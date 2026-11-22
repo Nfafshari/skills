@@ -36,6 +36,8 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | `grill-with-docs` | Runs `grilling` and `domain-modeling` together. User-invoked. From Matt Pocock. |
 | `domain-modeling` | Challenges terms and writes `docs/glossary.md` and ADRs as you design. Adapted from Matt Pocock. |
 | `codebase-design` | Vocabulary for deep modules, seams, and adapters, plus "design it twice". From Matt Pocock. |
+| `frontend-design` | Visual direction that avoids generated-looking UI: real references from the web, your likes and dislikes, a plan in `docs/design.md`, then build and critique. Adapted from Anthropic. |
+| `web-design-guidelines` | Reviews UI code against about 100 rules on accessibility, focus, forms, motion, typography, and performance, and offers lint rules for repeat findings. Adapted from Vercel. |
 | `prototype` | Throwaway prototype to answer a logic or UI question. From Matt Pocock. |
 | `to-plan` | Turns the conversation into a plan note in `docs/plans/`. User-invoked. Adapted from Matt Pocock's `to-spec`. |
 | `to-tickets` | Breaks a plan into vertical slices and creates Linear issues with "blocked by" relations. User-invoked. Adapted from Matt Pocock. |
@@ -64,3 +66,7 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 ## Hook
 
 `hooks/session-start.sh` runs at session start, resume, `/clear`, and after compaction. It adds the text of `unslop` and `my-workflow` to the context, about 2,000 tokens, so both apply in every session without being invoked.
+
+## Licenses
+
+Skills adapted from other projects keep their licenses. See [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
