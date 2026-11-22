@@ -70,7 +70,7 @@ Work through these in order. Get the user's sign-off before moving to the next s
 2. Concepts. Use the **my-skills:domain-modeling** skill. Go deep on the domain. Define each term in `docs/glossary.md`. Probe edge cases with concrete scenarios.
 3. Modules. Use the **my-skills:codebase-design** skill. Divide the app into modules by functionality, not by technical layer. Write one note per module in `docs/modules/`.
 4. Data flows. Design each feature as one deep data flow: a small interface at the top, with the behaviour behind it. Trace the path from the UI event to storage and back in the module note. List the flow's states and the events that move it between them. Offer an Excalidraw drawing of each flow with the **my-skills:excalidraw** skill.
-5. Design direction. Use the **my-skills:frontend-design** skill. Gather real references from the web, ask what the user likes and dislikes, and write `docs/design.md`. Show two or three variations with the **my-skills:prototype** skill and let the user pick. Skip this step for a project with no UI.
+5. Design direction. Use the **my-skills:interface-design** skill for app screens and the **my-skills:frontend-design** skill for landing and marketing pages. Gather real references from the web, ask what the user likes and dislikes, and write `docs/design.md`. Show two or three variations with the **my-skills:prototype** skill and let the user pick. Skip this step for a project with no UI.
 6. Stack and structure. Use the **my-skills:architect** skill. Propose the stack, the folder layout, and lint rules that enforce the module boundaries, so other modules can import only from a module's `index.ts`. Offer `/setup-pre-commit` so the lint rules, typecheck, and tests run on every commit. The user decides. Record each choice that passes the ADR tests as an ADR.
 
 When the steps are done, offer `/setup-project` to connect Linear.
@@ -82,7 +82,7 @@ If the project is too big to settle in one session, or the way to a first versio
 Build in vertical slices. A slice cuts one narrow path through every layer: UI, logic, data, and tests. A finished slice runs and can be shown. Run `/implement` with a Linear issue to build one slice. Debug with the **my-skills:diagnosing-bugs** skill.
 
 Work top down inside a slice:
-1. Build the UI first, with stubbed data, so the user can see what the feature needs. Follow `docs/design.md` and the **my-skills:frontend-design** skill.
+1. Build the UI first, with stubbed data, so the user can see what the feature needs. Follow `docs/design.md` and the **my-skills:interface-design** or **my-skills:frontend-design** skill. Stress the stubs with the **my-skills:break-ui** skill.
 2. List what the UI calls. That list is the interface the logic must provide.
 3. Build the business logic behind that interface.
 4. Connect it to data and replace the stubs.

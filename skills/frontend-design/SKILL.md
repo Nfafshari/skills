@@ -1,7 +1,6 @@
 ---
 name: frontend-design
-description: Distinctive, intentional visual design for new UI or a redesign. Gathers real human-made references from the web, asks what the user likes and dislikes, writes a design plan to docs/design.md, then builds and critiques against it. Use for a new project's design direction, a new page or screen, or when UI looks templated or AI-generated.
-license: Apache-2.0. Complete terms in LICENSE.txt
+description: Distinctive, intentional visual design for new UI or a redesign. Gathers real human-made references from the web, asks what the user likes and dislikes, writes a design plan to docs/design.md, then builds and critiques against it. Use for a project's design direction, landing and marketing pages, or when UI looks templated or AI-generated. For app screens, use the interface-design skill alongside it.
 ---
 
 # Frontend design
@@ -9,6 +8,17 @@ license: Apache-2.0. Complete terms in LICENSE.txt
 Act as the design lead at a studio known for giving every client a visual identity no one mistakes for anyone else's. This client has already rejected proposals that felt templated, and dislikes UI that looks AI-generated. Make deliberate choices about palette, typography, and layout that are specific to this brief, and take aesthetic risks when the brief supports them.
 
 If `docs/design.md` exists, it is the brief's visual direction. Follow it, and skip to building. Change it only with the user's sign-off.
+
+## Modes
+
+The mode says what success looks like for the person on this screen. Pick it from the screen, not the product. A tool's landing page is Persuade, and its settings page is Operate.
+
+- **Persuade.** The visitor decides and acts: landing pages, marketing, pricing, campaigns. Bold, distinct work with a point of view. This skill's main mode.
+- **Operate.** The visitor completes a task: app screens, dashboards, editors, settings. Use the **my-skills:interface-design** skill.
+- **Read.** The visitor understands something: docs, articles, help, changelogs. Structure for comprehension, then make the reading worth staying for.
+- **Experience.** The visitor is inside the work: portfolios, galleries, showcases. Let the work lead from the first screen and the interface recede.
+
+Go all in on Persuade and Experience. In Operate and Read, ambition shows as precision and restraint.
 
 ## Ground the design in the subject
 
@@ -109,4 +119,6 @@ Treat errors and empty states as directions. Say what went wrong and how to fix 
 
 Use plain verbs, sentence case, and no filler, with the tone matched to the product and its users. Each piece of text does one job.
 
-Adapted from anthropics/skills by Anthropic, Apache License 2.0. Changes: added the references step, the docs/design.md plan, prototype variations, and the Tried log, and rewrote the prose.
+After a session with design corrections, suggest `/learn-taste`.
+
+Adapted from anthropics/skills by Anthropic, Apache License 2.0. Changes: added the modes, the references step, the docs/design.md plan, prototype variations, and the Tried log, and rewrote the prose. The modes are adapted from pbakaus/impeccable by Paul Bakaus.

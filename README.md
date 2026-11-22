@@ -37,6 +37,10 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | `domain-modeling` | Challenges terms and writes `docs/glossary.md` and ADRs as you design. Adapted from Matt Pocock. |
 | `codebase-design` | Vocabulary for deep modules, seams, and adapters, plus "design it twice". From Matt Pocock. |
 | `frontend-design` | Visual direction that avoids generated-looking UI: real references from the web, your likes and dislikes, a plan in `docs/design.md`, then build and critique. Adapted from Anthropic. |
+| `interface-design` | Product UI such as dashboards, app screens, and settings: intent, the product's world, hierarchy, tokens, states, and checks before showing. Adapted from Damola Akinleye. |
+| `design-eng` | Interaction and motion polish: when to animate, easing, durations, springs, press states, popovers. |
+| `break-ui` | Feeds UI realistic worst-case data behind a dev-only toggle and reports what broke, with fixes. |
+| `learn-taste` | Turns your design corrections into rules with reasons in `docs/design.md`, or into lint checks. User-invoked. |
 | `web-design-guidelines` | Reviews UI code against about 100 rules on accessibility, focus, forms, motion, typography, and performance, and offers lint rules for repeat findings. Adapted from Vercel. |
 | `prototype` | Throwaway prototype to answer a logic or UI question. From Matt Pocock. |
 | `to-plan` | Turns the conversation into a plan note in `docs/plans/`. User-invoked. Adapted from Matt Pocock's `to-spec`. |
@@ -66,7 +70,3 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 ## Hook
 
 `hooks/session-start.sh` runs at session start, resume, `/clear`, and after compaction. It adds the text of `unslop` and `my-workflow` to the context, about 2,000 tokens, so both apply in every session without being invoked.
-
-## Licenses
-
-Skills adapted from other projects keep their licenses. See [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).

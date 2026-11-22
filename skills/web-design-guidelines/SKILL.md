@@ -27,4 +27,4 @@ The rules are a snapshot of [vercel-labs/web-interface-guidelines](https://githu
 
 To update the snapshot, download the newer `command.md`, review the diff, and keep the sentence case change.
 
-Adapted from vercel-labs/agent-skills by Vercel, MIT License. See [LICENSE](LICENSE).
+Adapted from vercel-labs/agent-skills by Vercel, MIT License.

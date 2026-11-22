@@ -24,7 +24,7 @@ If you are on the default branch, create a branch first. Use the issue's Linear 
 
 Work top down, as the **my-skills:my-workflow** skill describes:
 
-1. Build the UI with stubbed data, following `docs/design.md` and the **my-skills:frontend-design** skill. Run the app and check it renders.
+1. Build the UI with stubbed data, following `docs/design.md` and the **my-skills:interface-design** skill, or **my-skills:frontend-design** for a landing or marketing page. Run the app and check it renders. Then run the **my-skills:break-ui** skill on the stubs, and fix what it finds before moving on.
 2. List what the UI calls. Those calls are the seams. If the plan or ticket already names them, use those.
 3. Build the logic behind the seams with the **my-skills:tdd** skill.
 4. Connect the data and replace the stubs, also with **my-skills:tdd**.
@@ -49,6 +49,6 @@ Ask before you push or open a PR. Write the PR body with the **my-skills:pr** sk
 - When the PR merges, move the issue to Done. Linear's GitHub integration does this by itself when it is on. If it is off, move it when the user says the PR merged.
 - If the user has you commit straight to the default branch, move the issue to Done after the push.
 
-Report what you built, the evidence that it works, and the issue's new status.
+Report what you built, the evidence that it works, and the issue's new status. If the user corrected the design during the slice, suggest `/learn-taste`.
 
 Adapted from mattpocock/skills by Matt Pocock, MIT License.
