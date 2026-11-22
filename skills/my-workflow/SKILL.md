@@ -24,6 +24,10 @@ Proceed without asking on small, reversible work: naming inside a module, refact
 
 After the initial project setup, you may change structure when the work needs it. Say what you moved and why.
 
+## Corrections become checks
+
+When the user corrects you, first propose a check that makes the mistake impossible: a lint rule, a type, a test, or an API that can't be misused. Add a line to a skill or doc only when the lesson needs judgment and no check can hold it. The **my-skills:principle-encode-lessons-in-structure** skill has the rule.
+
 ## Docs are an Obsidian vault
 
 The `docs/` folder is the Obsidian vault. Keep it accurate and short. Each note covers one thing.
@@ -63,8 +67,8 @@ Work through these in order. Get the user's sign-off before moving to the next s
 1. Goals. Use the **my-skills:grilling** skill. Write `docs/goals.md`: who uses the app, the problem it solves, and what the first usable version does.
 2. Concepts. Use the **my-skills:domain-modeling** skill. Go deep on the domain. Define each term in `docs/glossary.md`. Probe edge cases with concrete scenarios.
 3. Modules. Use the **my-skills:codebase-design** skill. Divide the app into modules by functionality, not by technical layer. Write one note per module in `docs/modules/`.
-4. Data flows. Design each feature as one deep data flow: a small interface at the top, with the behaviour behind it. Trace the path from the UI event to storage and back in the module note. Offer an Excalidraw drawing of each flow with the **my-skills:excalidraw** skill.
-5. Stack and structure. Use the **my-skills:architect** skill. Propose the stack and the folder layout. The user decides. Record each choice that passes the ADR tests as an ADR.
+4. Data flows. Design each feature as one deep data flow: a small interface at the top, with the behaviour behind it. Trace the path from the UI event to storage and back in the module note. List the flow's states and the events that move it between them. Offer an Excalidraw drawing of each flow with the **my-skills:excalidraw** skill.
+5. Stack and structure. Use the **my-skills:architect** skill. Propose the stack, the folder layout, and lint rules that enforce the module boundaries, so other modules can import only from a module's `index.ts`. The user decides. Record each choice that passes the ADR tests as an ADR.
 
 When the steps are done, offer `/setup-project` to connect Linear.
 
@@ -83,6 +87,10 @@ Work top down inside a slice:
 Group code by feature, not by layer. Each module is one folder. Inside it, the UI or route, the logic, and the data access are separate files.
 
 Each module exposes its interface through one `index.ts`. Other modules import only from that file, never from the module's internals.
+
+Write no code comments. A comment that explains a workaround means the workaround needs fixing. A comment that states a constraint should become a check. The exceptions are license headers, doc comments on a public interface, and behaviour forced by an outside dependency the project can't change. Run `/no-comments` to clean up a diff. The user reads code with the **explain-code** skill, not through comments.
+
+When the project's first slice runs, suggest `/create-verification-skill` so the agent can drive the app and prove each slice works. Each later slice updates the feature map in the same change.
 
 ## Linear
 
