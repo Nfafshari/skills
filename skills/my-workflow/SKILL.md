@@ -68,7 +68,7 @@ Work through these in order. Get the user's sign-off before moving to the next s
 2. Concepts. Use the **my-skills:domain-modeling** skill. Go deep on the domain. Define each term in `docs/glossary.md`. Probe edge cases with concrete scenarios.
 3. Modules. Use the **my-skills:codebase-design** skill. Divide the app into modules by functionality, not by technical layer. Write one note per module in `docs/modules/`.
 4. Data flows. Design each feature as one deep data flow: a small interface at the top, with the behaviour behind it. Trace the path from the UI event to storage and back in the module note. List the flow's states and the events that move it between them. Offer an Excalidraw drawing of each flow with the **my-skills:excalidraw** skill.
-5. Stack and structure. Use the **my-skills:architect** skill. Propose the stack, the folder layout, and lint rules that enforce the module boundaries, so other modules can import only from a module's `index.ts`. The user decides. Record each choice that passes the ADR tests as an ADR.
+5. Stack and structure. Use the **my-skills:architect** skill. Propose the stack, the folder layout, and lint rules that enforce the module boundaries, so other modules can import only from a module's `index.ts`. Offer `/setup-pre-commit` so the lint rules, typecheck, and tests run on every commit. The user decides. Record each choice that passes the ADR tests as an ADR.
 
 When the steps are done, offer `/setup-project` to connect Linear.
 

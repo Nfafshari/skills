@@ -43,11 +43,15 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | `implement` | Builds one Linear issue as a slice, UI first, with TDD at the seams, then verifies, reviews, and commits. Moves the issue through In Progress, In Review, and Done. User-invoked. Adapted from Matt Pocock. |
 | `tdd` | Red to green loop at agreed seams, what makes a good test, when to mock, and regression tests for bugs. Adapted from Matt Pocock and pstack. |
 | `diagnosing-bugs` | Six phases for hard bugs: build a feedback loop that goes red, minimise, rank hypotheses, instrument, fix at the root, clean up. Adapted from Matt Pocock. |
+| `quick-validate` | Reviews a diff in two parallel subagents: Standards against the repo's written rules and a code smell baseline, Spec against the Linear issue, plan, and ADR. Adapted from Matt Pocock's `code-review`. |
+| `pr` | PR body with a summary visual, before and after evidence, how to test, and merge danger, plus a `Fixes` line for Linear. Adapted from Matt Pocock. |
+| `blast-radius` | Finds what a change could break beyond the diff and proves the one fact its safety depends on by running code. User-invoked. Adapted from pstack. |
+| `setup-pre-commit` | Husky and lint-staged with Prettier, lint, typecheck, and tests on every commit. User-invoked. Adapted from Matt Pocock. |
 | `research` | Background agent reads primary sources and writes a note in `docs/research/`. Adapted from Matt Pocock. |
 | `architect` | Sketches two shapes for a change before code, recommends one, and lets you pick. User-invoked. Adapted from pstack. |
 | `in-your-own-words` | Restates your goals and the problem in its own words. User-invoked. From pstack. |
 | `typescript-best-practices` | TypeScript rules and examples: discriminated unions, branded types, no `as` casts, boundary parsing. From pstack. |
-| `principle-*` | Twelve short principles the agent loads when they apply: foundational thinking, model the domain, experience first, sequence verifiable units, type system discipline, boundary discipline, test behavior, subtract before you add, prove it works, encode lessons in structure, fix root causes, attack the premise. From pstack. |
+| `principle-*` | Thirteen short principles the agent loads when they apply: foundational thinking, model the domain, experience first, sequence verifiable units, type system discipline, boundary discipline, test behavior, subtract before you add, prove it works, encode lessons in structure, fix root causes, attack the premise, minimize reader load. From pstack. |
 | `no-comments` | Spawns the `comment-sicko` agent to strip comments from a diff, then fixes the workarounds they excused. User-invoked. From pstack. |
 | `create-verification-skill` | Generates a project skill with a feature map and an app driver, so the agent can prove each slice works. User-invoked. Adapted from pstack. |
 | `unslop` | Cuts AI tells from replies and docs. Adapted from pstack. |

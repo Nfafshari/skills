@@ -37,13 +37,13 @@ Apply the **my-skills:principle-prove-it-works** skill. If the project has a `ve
 
 ## 5. Review
 
-Run `/code-review` on the change and fix what it finds. Then run `/no-comments`.
+Run the **my-skills:quick-validate** skill to check the change against the repo's rules and the ticket, and the built-in `/code-review` to look for bugs. Fix what they find. Then run `/no-comments`.
 
 ## 6. Commit and close the loop
 
 Commit to the branch. Check off the acceptance criteria in the Linear issue that the evidence proves.
 
-Ask before you push or open a PR. Put the issue identifier in the PR title.
+Ask before you push or open a PR. Write the PR body with the **my-skills:pr** skill, and put the issue identifier in the PR title.
 
 - When the PR is open, move the issue to In Review.
 - When the PR merges, move the issue to Done. Linear's GitHub integration does this by itself when it is on. If it is off, move it when the user says the PR merged.
