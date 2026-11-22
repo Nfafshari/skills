@@ -80,7 +80,9 @@ Work top down inside a slice:
 3. Build the business logic behind that interface.
 4. Connect it to data and replace the stubs.
 
-Group code by feature, not by layer. A feature's UI, logic, and data access sit together.
+Group code by feature, not by layer. Each module is one folder. Inside it, the UI or route, the logic, and the data access are separate files.
+
+Each module exposes its interface through one `index.ts`. Other modules import only from that file, never from the module's internals.
 
 ## Linear
 
