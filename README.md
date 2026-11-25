@@ -68,6 +68,7 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | `correct` | Finds mistakes agents keep repeating and makes each impossible, proving every new check on a real past mistake. User-invoked. Adapted from pstack. |
 | `writing-for-agents` | How to write skills and `CLAUDE.md`: descriptions, context cost, steps with clear done conditions, moving reference out of the main file. From Matt Pocock. |
 | `unslop` | Cuts AI tells from replies and docs. Adapted from pstack. |
+| `ponytail` | Lazy senior dev mode: the smallest complete change, no unrequested abstractions, a test for non-trivial logic. Levels lite, full, ultra. From [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (MIT). |
 | `learn-topic` | Multi-session course on a topic: mission, lessons, reference sheets, learning records. Adapted from Matt Pocock's `teach`. |
 | `explain-code` | Plain explanation of how and why code in this repo works, with step-by-step diagrams. Adapted from pstack's `teach`. |
 | `excalidraw` | Writes a diagram as an Obsidian Excalidraw drawing. Offered by `explain-code` and `learn-topic`. |
@@ -76,4 +77,4 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 
 ## Hook
 
-`hooks/session-start.sh` runs at session start, resume, `/clear`, and after compaction. It adds the text of `unslop` and `my-workflow` to the context, about 2,000 tokens, so both apply in every session without being invoked.
+`hooks/session-start.sh` runs at session start, resume, `/clear`, and after compaction. It adds the text of `unslop`, `my-workflow` and `ponytail` to the context, about 3,000 tokens, so all three apply in every session without being invoked. `ponytail` applies only when code is written, changed or reviewed.
