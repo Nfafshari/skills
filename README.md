@@ -33,7 +33,7 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | `my-workflow` | How I build software: when to ask, docs as an Obsidian vault, vertical slices UI first, deep data flows, Linear. |
 | `setup-project` | Connects a repo to a Linear team and records it in the repo's `CLAUDE.md`. User-invoked. |
 | `grilling` | Interviews you about a plan in rounds of numbered questions, each with a recommended answer. From Matt Pocock. |
-| `grill-with-docs` | Runs `grilling` and `domain-modeling` together. User-invoked. From Matt Pocock. |
+| `grill-with-docs` | Runs `grilling` and `domain-modeling` together. From Matt Pocock. |
 | `domain-modeling` | Challenges terms and writes `docs/glossary.md` and ADRs as you design. Adapted from Matt Pocock. |
 | `codebase-design` | Vocabulary for deep modules, seams, and adapters, plus "design it twice". From Matt Pocock. |
 | `frontend-design` | Visual direction that avoids generated-looking UI: real references from the web, your likes and dislikes, a plan in `docs/design.md`, then build and critique. Adapted from Anthropic. |
@@ -46,7 +46,7 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | `to-plan` | Turns the conversation into a plan note in `docs/plans/`. User-invoked. Adapted from Matt Pocock's `to-spec`. |
 | `to-tickets` | Breaks a plan into vertical slices and creates Linear issues with "blocked by" relations. User-invoked. Adapted from Matt Pocock. |
 | `wayfinder` | Plans work too big for one session as a map of decision tickets in Linear, then resolves them one at a time. User-invoked. Adapted from Matt Pocock. |
-| `implement` | Builds one Linear issue as a slice, UI first, with TDD at the seams, then verifies, reviews, and commits. Moves the issue through In Progress, In Review, and Done. User-invoked. Adapted from Matt Pocock. |
+| `implement` | Builds one Linear issue as a slice, UI first, with TDD at the seams, then verifies, reviews, and commits. Moves the issue through In Progress, In Review, and Done. Adapted from Matt Pocock. |
 | `tdd` | Red to green loop at agreed seams, what makes a good test, when to mock, and regression tests for bugs. Adapted from Matt Pocock and pstack. |
 | `diagnosing-bugs` | Six phases for hard bugs: build a feedback loop that goes red, minimise, rank hypotheses, instrument, fix at the root, clean up. Adapted from Matt Pocock. |
 | `quick-validate` | Reviews a diff in two parallel subagents: Standards against the repo's written rules and a code smell baseline, Spec against the Linear issue, plan, and ADR. Adapted from Matt Pocock's `code-review`. |
@@ -60,7 +60,7 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 | `principle-*` | Thirteen short principles the agent loads when they apply: foundational thinking, model the domain, experience first, sequence verifiable units, type system discipline, boundary discipline, test behavior, subtract before you add, prove it works, encode lessons in structure, fix root causes, attack the premise, minimize reader load. From pstack. |
 | `no-comments` | Spawns the `comment-sicko` agent to strip comments from a diff, then fixes the workarounds they excused. User-invoked. From pstack. |
 | `create-verification-skill` | Generates a project skill with a feature map and an app driver, so the agent can prove each slice works. User-invoked. Adapted from pstack. |
-| `handoff` | Writes the session as a handoff file a fresh session can pick up, pointing to plans, ADRs, and Linear instead of repeating them. User-invoked. Adapted from Matt Pocock. |
+| `handoff` | Writes the session as a handoff file a fresh session can pick up, pointing to plans, ADRs, and Linear instead of repeating them. Adapted from Matt Pocock. |
 | `recall` | Rebuilds your context on a topic from past sessions, Linear, git, and `docs/`, as a short brief with the next move. User-invoked. Adapted from pstack. |
 | `ketchup` | Catches you up on everything since your last message and lists each decision waiting on you. User-invoked. Adapted from pstack. |
 | `bro` | Re-explains the last message in plain words with the project's terms. User-invoked. Adapted from pstack and Matt Pocock. |

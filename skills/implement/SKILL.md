@@ -1,7 +1,6 @@
 ---
 name: implement
 description: Build one ticket or a described piece of work as a vertical slice, UI first, with TDD at the agreed seams, then verify, review, and commit. Moves the Linear issue through its statuses. Use for /implement, often with a Linear issue such as NFA-12.
-disable-model-invocation: true
 ---
 
 # Implement

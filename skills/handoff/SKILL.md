@@ -2,7 +2,6 @@
 name: handoff
 description: Write the current session as a handoff document a fresh session can pick up from. Pass what the next session will be used for.
 argument-hint: "What will the next session be used for?"
-disable-model-invocation: true
 ---
 
 # Handoff
