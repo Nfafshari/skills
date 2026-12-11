@@ -97,7 +97,9 @@ When the project's first slice runs, suggest `/create-verification-skill` so the
 
 ## Linear
 
-Each ADR gets a Linear project. Each vertical slice that carries out the ADR is an issue in that project. Order between slices uses Linear's "blocked by" relation. Put the Linear project URL in the ADR frontmatter, and the ADR file path in the Linear project description.
+Each feature gets a Linear project, and its description lists the ADR files the feature carries out. One feature often carries out several ADRs. Each vertical slice of the feature is an issue in that project. Order between slices uses Linear's "blocked by" relation. Put the Linear project URL in the frontmatter of each ADR it carries out.
+
+Write issues only for the next project to build. Later projects hold a description and their ADRs until their turn, because issues written early go stale once the earlier work lands.
 
 An issue moves to In Progress when work starts, In Review when its PR opens, and Done when the PR merges.
 
