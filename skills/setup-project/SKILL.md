@@ -1,7 +1,6 @@
 ---
 name: setup-project
 description: Connect a repo to Linear. Checks the Linear connection, asks which Linear team the repo uses, and records it in the repo's CLAUDE.md so other skills know where to create projects and issues. Use for /setup-project, or when a skill needs Linear and the repo's CLAUDE.md has no Linear section.
-disable-model-invocation: true
 ---
 
 # Setup project
