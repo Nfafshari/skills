@@ -80,3 +80,5 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 `hooks/session-start.sh` runs at session start, resume, `/clear`, and after compaction. It adds the text of `unslop`, `my-workflow` and `ponytail` to the context, about 3,000 tokens, so all three apply in every session without being invoked. `ponytail` applies only when code is written, changed or reviewed.
 
 Each skill is its own hook command. Claude Code saves hook output over its size cap to a file and passes only a 2 KB preview to the model, so one combined output of all three skills never arrived whole. `hooks/check-size.sh` fails when a skill grows past 9,000 bytes, and CI runs it on every pull request. Run it before you lengthen one of these three skills.
+
+`hooks/deny-ask-user-question.sh` is a PreToolUse hook that denies every `AskUserQuestion` call, so agents ask design decisions as a grilling round in chat, as `my-workflow` says. It also blocks the Claude app's own multiple-choice cards.
