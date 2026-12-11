@@ -18,6 +18,17 @@
           }
         ]
       }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/deny-ask-user-question.sh\""
+          }
+        ]
+      }
     ]
   }
 }
