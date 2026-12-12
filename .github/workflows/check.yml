@@ -11,3 +11,9 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: hooks/check-size.sh
+
+  route-skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: hooks/test-route-skills.sh

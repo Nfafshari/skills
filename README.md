@@ -82,3 +82,5 @@ Supporting files (scripts, references, templates) go alongside `SKILL.md` in the
 Each skill is its own hook command. Claude Code saves hook output over its size cap to a file and passes only a 2 KB preview to the model, so one combined output of all three skills never arrived whole. `hooks/check-size.sh` fails when a skill grows past 9,000 bytes, and CI runs it on every pull request. Run it before you lengthen one of these three skills.
 
 `hooks/deny-ask-user-question.sh` is a PreToolUse hook that denies every `AskUserQuestion` call, so agents ask design decisions as a grilling round in chat, as `my-workflow` says. It also blocks the Claude app's own multiple-choice cards.
+
+`hooks/route-skills.sh` is a UserPromptSubmit hook. On every prompt it tells Claude to look for a fitting my-skills skill first and to prefer it over another skill or built-in command with the same job. It also names the skills whose trigger words appear in the prompt, from a table in the script. `hooks/test-route-skills.sh` checks the table against sample prompts, and CI runs it. Add a row there when a skill keeps going unused.

@@ -1,7 +1,6 @@
 ---
 name: recall
 description: Rebuild the user's recent working context on a topic from past sessions, Linear, git, and the docs vault, then hand back a short brief of where things stand and what to do next. Use for "recall my work on X", "catch me up", or "where did I leave off".
-disable-model-invocation: true
 ---
 
 # Recall
